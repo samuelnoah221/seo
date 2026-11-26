@@ -362,10 +362,10 @@ with tab1:
                 file_name=f"seo_report_{vid}.json",
                 mime="application/json",
             )
-
 with tab2:
     st.markdown("""
 ### How this works
+
 This tool is **100% policy-safe**. It does *not* fake views, likes, or subscribers — those are against YouTube's Terms of Service and lead to strikes or termination.
 
 Instead, it boosts **organic SEO** by optimizing the factors YouTube's algorithm actually measures:
@@ -376,12 +376,14 @@ Instead, it boosts **organic SEO** by optimizing the factors YouTube's algorithm
 4. **CTR & Retention tips** — timestamps, hooks, description structure
 
 ### Real boosting = real optimization
+
 - YouTube ranks based on **CTR + watch time + relevance**
 - This tool fixes *relevance* (keywords) and *CTR* (title/thumbnail/description)
 - Combined, they produce measurable ranking growth in 2–4 weeks
 
 ### Setup (optional, for auto-fetch)
-1. Get a free YouTube Data API key → https://console.cloud.google.com/
+
+1. Get a free YouTube Data API key from the Google Cloud Console
 2. In Streamlit Cloud: **Settings → Secrets**, add:
    ```toml
    YOUTUBE_API_KEY = "AIza..."
